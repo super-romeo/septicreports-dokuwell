@@ -15,6 +15,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="description" content="For septic companies with 1–10 trucks: trip tickets and pumping records from each job, inspection reports and batch submission.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -73,38 +77,68 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">Septic Report Desk</a></div>
-  <nav class="top"><a href="#what" data-ev="click_nav_what">What you get</a><a href="price.html" data-ev="click_nav_price">Price</a><a href="#example" data-ev="click_nav_example">Example</a><a href="#start" data-ev="click_nav_start">Start</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">Septic Report Desk</a>
+  <nav><a href="#what" data-ev="click_nav_what">What you get</a><a href="price.html" data-ev="click_nav_price">Price</a><a href="#example" data-ev="click_nav_example">Example</a><a href="#start" data-ev="click_nav_start">Start</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>Septic pumping and inspection reports for your county — filled from the job, sent in one batch</h1>
-    <p class="sub">For septic companies with 1 to 10 trucks: each pump-out and inspection is entered once by the driver, trip tickets and disposal records are filled automatically, and the reports go to the county and state in the format they require — one batch instead of a stack of forms.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">I need this</a>
-    <p class="cta-note">Early access · No payment is taken on this page yet</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> For septic companies with 1 to 10 trucks</p>
+      <h1 class="rise" style="--i:1" data-len="long">Septic pumping and inspection reports for your county&nbsp;<span class="soft">— filled from the job, sent in one batch</span></h1>
+      <p class="rise" style="--i:2">For septic companies with 1 to 10 trucks: each pump-out and inspection is entered once by the driver, trip tickets and disposal records are filled automatically, and the reports go to the county and state in the format they require — one batch instead of a stack of forms.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">I need this</a>
+      <p class="meta rise" style="--i:4">Early access · No payment is taken on this page yet</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="70" width="1040" height="660" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="150" font-size="40" fill="#0a1524" font-weight="600">Septic Report Desk</text><line x1="120" y1="190" x2="1080" y2="190" stroke="#dde2ea" stroke-width="3" /><rect x="120" y="240" width="48" height="48" rx="10" fill="#12397a" stroke="#dde2ea" stroke-width="2" /><text x="190" y="274" font-size="30" fill="#0a1524">Trip tickets</text><rect x="120" y="350" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="384" font-size="30" fill="#0a1524">Inspection reports</text><rect x="120" y="460" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="494" font-size="30" fill="#0a1524">Batch submission</text><rect x="120" y="570" width="48" height="48" rx="10" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><text x="190" y="604" font-size="30" fill="#0a1524">Tank history</text><rect x="760" y="240" width="340" height="430" rx="20" fill="#dfe8f7" /><rect x="800" y="400" width="44" height="220" rx="8" fill="#12397a" stroke="#dde2ea" stroke-width="2" /><rect x="870" y="480" width="44" height="140" rx="8" fill="#b9c3d2" stroke="#dde2ea" stroke-width="2" /><rect x="940" y="360" width="44" height="260" rx="8" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="1010" y="520" width="44" height="100" rx="8" fill="#dde2ea" stroke="#dde2ea" stroke-width="2" /></svg></figure>
+    <dl class="facts">
+      <div><dt>For</dt><dd>Septic companies</dd></div>
+      <div><dt>Reports</dt><dd>Sent in one batch</dd></div>
+      <div><dt>Driver</dt><dd>Entered once by the driver</dd></div>
+      <div><dt>Access</dt><dd>Early access</dd></div>
+    </dl>
+  </section>
 
   <section id="what" data-view="features_view">
-    <h2>What you get</h2>
-    <div class="grid">
-      <div class="card"><b>Trip tickets</b><span>Address, tank size, gallons pumped, disposal site and truck — filled from the job on the driver's phone.</span><br><a class="btn" href="price.html" data-ev="feature_trip">I need this</a></div>
-      <div class="card"><b>Inspection reports</b><span>Tank and drainfield condition with photos, in your county's report layout.</span><br><a class="btn" href="price.html" data-ev="feature_inspection">I need this</a></div>
-      <div class="card"><b>Batch submission</b><span>The week's or month's reports packed in the format the county or state asks for.</span><br><a class="btn" href="price.html" data-ev="feature_batch">I need this</a></div>
-      <div class="card"><b>Tank history</b><span>Every pump-out and inspection by property address, with the reports that were sent.</span><br><a class="btn" href="price.html" data-ev="feature_history">I need this</a></div>
+    <div class="stack"><h2>What you get</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">Trip tickets</text><rect x="96" y="190" width="36" height="36" rx="8" fill="#12397a" /><rect x="160" y="196" width="420" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="270" width="36" height="36" rx="8" fill="#b9c3d2" /><rect x="160" y="276" width="300" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="350" width="36" height="36" rx="8" fill="#dde2ea" /><rect x="160" y="356" width="360" height="24" rx="12" fill="#dde2ea" /><rect x="96" y="430" width="36" height="36" rx="8" fill="#dfe8f7" /><rect x="160" y="436" width="220" height="24" rx="12" fill="#dde2ea" /></svg></div>
+        <h3>Trip tickets</h3><p>Address, tank size, gallons pumped, disposal site and truck — filled from the job on the driver's phone.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_trip">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">Inspection reports</text><rect x="96" y="190" width="340" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="260" width="260" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="330" width="300" height="22" rx="11" fill="#dde2ea" /><rect x="96" y="400" width="180" height="22" rx="11" fill="#dde2ea" /><circle cx="600" cy="430" r="70" fill="#dfe8f7" stroke="#12397a" stroke-width="6" /><polyline points="560,430 590,462 646,400" fill="none" stroke="#12397a" stroke-width="8" /></svg></div>
+        <h3>Inspection reports</h3><p>Tank and drainfield condition with photos, in your county's report layout.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_inspection">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><text x="70" y="110" font-size="32" fill="#0a1524" font-weight="600">Batch submission</text><rect x="70" y="170" width="260" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="100" y="230" width="180" height="20" rx="10" fill="#dde2ea" /><rect x="100" y="300" width="140" height="20" rx="10" fill="#dde2ea" /><rect x="100" y="370" width="160" height="20" rx="10" fill="#dde2ea" /><rect x="470" y="170" width="260" height="360" rx="18" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="500" y="230" width="180" height="20" rx="10" fill="#dde2ea" /><rect x="500" y="300" width="140" height="20" rx="10" fill="#dde2ea" /><rect x="500" y="370" width="160" height="20" rx="10" fill="#dde2ea" /><rect x="350" y="330" width="80" height="16" fill="#12397a" /><polygon points="430,314 468,338 430,362" fill="#12397a" /></svg></div>
+        <h3>Batch submission</h3><p>The week's or month's reports packed in the format the county or state asks for.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_batch">I need this</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="56" y="48" width="688" height="504" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="96" y="120" font-size="32" fill="#0a1524" font-weight="600">Tank history</text><rect x="96" y="180" width="600" height="64" rx="32" fill="#12397a" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="265" width="600" height="64" rx="32" fill="#dfe8f7" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="350" width="600" height="64" rx="32" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="96" y="435" width="600" height="64" rx="32" fill="#dfe8f7" stroke="#dde2ea" stroke-width="3" /></svg></div>
+        <h3>Tank history</h3><p>Every pump-out and inspection by property address, with the reports that were sent.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_history">I need this</a>
+      </article>
     </div>
   </section>
 
-  <section id="example" data-view="example_view">
-    <h2>Example (fictional data)</h2>
-    <p class="fine">Three-truck company, two counties. Monday: 14 pump-outs entered on site — gallons, tank size, disposal plant. Friday: county A gets its weekly batch file, county B the inspection reports with photos. One tank flagged for a baffle repair — follow-up job created.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Choose your plan</a>
+  <section id="example" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Example</h2>
+      <p>Three-truck company, two counties. Monday: 14 pump-outs entered on site — gallons, tank size, disposal plant. Friday: county A gets its weekly batch file, county B the inspection reports with photos. One tank flagged for a baffle repair — follow-up job created.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Choose your plan</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="200" y1="150" x2="1000" y2="150" stroke="#dde2ea" stroke-width="6" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="240" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Monday</text><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="600" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">pump-outs</text><circle cx="960" cy="150" r="22" fill="#12397a" stroke="#12397a" stroke-width="6" /><text x="960" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Friday</text><rect x="120" y="300" width="960" height="420" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="170" y="380" font-size="36" fill="#0a1524" font-weight="600">weekly batch</text><rect x="170" y="440" width="620" height="28" rx="14" fill="#12397a" /><rect x="170" y="500" width="480" height="28" rx="14" fill="#dde2ea" /><rect x="170" y="560" width="540" height="28" rx="14" fill="#b9c3d2" /><rect x="170" y="620" width="360" height="28" rx="14" fill="#dfe8f7" /></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>How it works</h2>
-    <p>A septic company does more than pump tanks. For each job the county or the state wants a record: where the tank is, how big it is, how many gallons were pumped, which truck hauled the septage and where it was disposed. Inspections at property sales or permits add their own reports. Requirements differ from county to county, and many still collect paper trip tickets.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>How it works</h2></div>
+    <div class="stack">
+      <p>A septic company does more than pump tanks. For each job the county or the state wants a record: where the tank is, how big it is, how many gallons were pumped, which truck hauled the septage and where it was disposed. Inspections at property sales or permits add their own reports. Requirements differ from county to county, and many still collect paper trip tickets.</p>
     <p>Software for this exists, but it is often built for large fleets and priced accordingly. Septic Report Desk is made for companies with one to ten trucks that want the reports done without a back office.</p>
     <p>The driver enters each job on the phone at the property: address, tank size and type, gallons pumped, condition notes and photos. The truck and the disposal site are chosen from a short list. From these entries the service fills the trip ticket and the pumping record automatically, so nobody re-types them in the evening.</p>
     <p>Inspection reports are filled the same way: tank, baffles, risers, drainfield and the overall result, with photos attached. The report follows the layout your county uses, and you can add your own comments before it goes to the property owner, the buyer's agent or the county.</p>
@@ -112,31 +146,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>Setting up is done once. You add your trucks, your disposal sites and the counties you work in, and for each county you choose how it wants reports: weekly or monthly, portal file, PDF or its own form. Existing customers can be imported from a spreadsheet with addresses and tank details, so the first jobs already have the property information filled in.</p>
     <p>The office sees every job as soon as the driver finishes it. If a tank needs a repair or a follow-up inspection, the driver marks it on site and the office gets a task to call the owner. When a county or a homeowner asks for the record of a past pump-out, it is found by address in seconds, together with the report that was sent.</p>
     <p>The service keeps records and prepares reports from your own data. Your license, the disposal permits and the accuracy of each entry remain your responsibility. We are not affiliated with any county, state agency or disposal facility.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Questions</h2>
-    <h3>Which counties and states are supported?</h3>
-    <p>Reports are prepared in the format each county or state asks for; you set up your counties once.</p>
-    <h3>Do drivers need training?</h3>
-    <p>No. A job is entered on the phone in a minute: address, tank, gallons, disposal site and photos.</p>
-    <h3>Can I import my customer list?</h3>
-    <p>Yes, from a spreadsheet with addresses and tank details.</p>
-    <h3>Do you submit reports for me?</h3>
-    <p>No. You review each batch and submit it to the county or state yourself.</p>
-    <h3>Can I use it already?</h3>
-    <p>Not yet. The service is in preparation, and we are checking whether septic companies need it.</p>
+    <div class="stack"><h2>Questions</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>Which counties and states are supported?</h3><p>Reports are prepared in the format each county or state asks for; you set up your counties once.</p></div>
+      <div class="split flip"><h3>Do drivers need training?</h3><p>No. A job is entered on the phone in a minute: address, tank, gallons, disposal site and photos.</p></div>
+      <div class="split flip"><h3>Can I import my customer list?</h3><p>Yes, from a spreadsheet with addresses and tank details.</p></div>
+      <div class="split flip"><h3>Do you submit reports for me?</h3><p>No. You review each batch and submit it to the county or state yourself.</p></div>
+      <div class="split flip"><h3>Can I use it already?</h3><p>Not yet. The service is in preparation, and we are checking whether septic companies need it.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Add your first county</h2>
-    <p><label>Trucks in your company<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— please choose —</option><option>1</option><option>2–3</option><option>4–6</option><option>7–10</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Add a county</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Add your first county</h2>
+    </div>
+    <div class="tile stack">
+      <label>Trucks in your company<select data-ev-focus="form_start"><option value="">— please choose —</option><option>1</option><option>2–3</option><option>4–6</option><option>7–10</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Add a county</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>Septic Report Desk</b></p>
   <p><a href="privacy.html" data-ev="click_legal_privacy">Privacy</a></p>
-  <p class="muted">Record keeping and report preparation only: you review and submit. Not affiliated with any county, state agency or disposal facility.</p>
+  <p>Record keeping and report preparation only: you review and submit. Not affiliated with any county, state agency or disposal facility.</p>
 </div></footer>
 
 </body>
